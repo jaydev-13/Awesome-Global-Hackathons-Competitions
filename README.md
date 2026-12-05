@@ -55,6 +55,7 @@
 | **TechGig Code Gladiators** | INR 50 Lakh (~$60K) | Annual | Open to all | [techgig.com/codegladiators](https://www.techgig.com/codegladiators) |
 | **Leetcode Weekly Contest** | LeetCode coins + recognition | Weekly | Open to all | [leetcode.com/contest](https://leetcode.com/contest) |
 | **AtCoder Grand Contest** | $1,000–$3,000 | Several/year | Open to all | [atcoder.jp](https://atcoder.jp) |
+| **Speed Demon (Hackathon Raptors)** | $2,000 cash (P1 $700) + partner prizes | Annual (Part II: 29 Jan – 1 Feb 2027) | Open to all, teams of 1–4 | [speeddemon.dev](https://speeddemon.dev/2027/) |
 
 ---
 
